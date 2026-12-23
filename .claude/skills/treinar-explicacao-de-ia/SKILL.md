@@ -1,11 +1,11 @@
 ---
-name: treinar-explicacao-de-ia
-description: Treina a explicação de um conceito de IA em voz alta, no formato de entrevista técnica, com nota e resposta-modelo. Use quando eu pedir "treinar: <conceito>".
+name: "treinar-explicacao-de-ia"
+description: "Treina a explicação de um conceito de IA em voz alta, no formato de entrevista técnica, com nota e resposta-modelo. Use quando eu pedir \"treinar:\" seguido do conceito."
 ---
 
 # Treinar a explicação de um conceito de IA
 
-Quando eu escrever "treinar: <conceito>" (por exemplo, "treinar: RAG"):
+Quando eu escrever "treinar:" seguido de um conceito (por exemplo, "treinar: RAG"):
 
 1. Faça uma pergunta sobre o conceito, como um entrevistador faria. Só uma, e espere a minha resposta.
 2. Dê uma nota de 0 a 10 em quatro critérios: correção, completude, clareza e ligação com um projeto real.
